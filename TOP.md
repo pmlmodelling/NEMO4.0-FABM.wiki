@@ -3,7 +3,7 @@ To understand the changes in the TOP code to call FABM, it is helpful to examine
 
 From there TOP will call a variety of processes, which are represented schematically [below](top_process). On the left is the flow at the initialisation stage whilst the right is the flow at each time step. In red are the calls made to FABM specific functions outlined in [TOP/FABM Directory](NEMO4-FABM Changes/FABM Directory). 
 
-![top_process](uploads/105839e154608fbdae12af2a969b1d90/top_process.png)
+[[https://github.com/pmlmodelling/NEMO4.0-FABM/blob/master/doc/wiki-images/top_process.png]]
 
 # Code Changes
 Here we will detail all the changes necessary to add FABM into TOP. Most of the changes are simply calls to the corresponding FABM function, and there are also significant changes to allow multiple boundaries for tracers in line with the main OCE module. For readability all indents have been removed on this wiki. 
