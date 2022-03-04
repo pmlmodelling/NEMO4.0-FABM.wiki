@@ -1,7 +1,7 @@
 # Overview of TOP structure
 To understand the changes in the TOP code to call FABM, it is helpful to examine the flow structure. TOP is called from two locations in the main OCE code; one at the beginning to initialise the tracers, followed by a call every time step to update the values. 
 
-From there TOP will call a variety of processes, which are represented schematically [below](top_process). On the left is the flow at the initialisation stage whilst the right is the flow at each time step. In red are the calls made to FABM specific functions outlined in [TOP/FABM Directory](NEMO4-FABM Changes/FABM Directory). 
+From there TOP will call a variety of processes, which are represented schematically below. On the left is the flow at the initialisation stage whilst the right is the flow at each time step. In red are the calls made to FABM specific functions outlined in [TOP/FABM Directory](https://github.com/pmlmodelling/NEMO4.0-FABM/wiki/FABM-Directory). 
 
 [[https://github.com/pmlmodelling/NEMO4.0-FABM/blob/master/doc/wiki-images/top_process.png]]
 
