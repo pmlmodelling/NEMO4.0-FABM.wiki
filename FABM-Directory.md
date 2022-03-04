@@ -24,7 +24,7 @@ A script to control initialisation of FABM tracers; Creates model instance from 
 Reads fabm specific variables from namelist_fabm_cfg if it exists and provide an override routine to the declaration of pelagic variables. 
 
 ### trcsms_fabm.F90
-Main time-stepping script called from *TOP/trcsms.F90*. This flow is detailed [below](fabm), with calls to functions within *trcsms_fabm.F90* itself and additional functions located in *inputs_fabm.F90* and *vertical_movement_fabm.F90*. 
+Main time-stepping script called from *TOP/trcsms.F90*. This flow is detailed in the image below, with calls to functions within *trcsms_fabm.F90* itself and additional functions located in *inputs_fabm.F90* and *vertical_movement_fabm.F90*. 
 
 Note that the 3D tracers themselves are not updated here, they are updated through *trc_trp.F90* in TOP. As of NEMO4 the open boundaries are applied there as well. 
 
