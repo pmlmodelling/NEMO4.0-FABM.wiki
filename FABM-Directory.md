@@ -1,4 +1,4 @@
-The TOP/FABM directory contains all the routines needed to run FABM and are all additions to the standard NEMO code. Whilst generally these scripts are transferable between different versions of NEMO, there are references to some general NEMO variables, parameters and routines that may change between different NEMO versions. Details on how these functions interact with the TOP code can be found [here](NEMO4-FABM Changes/TOP). 
+The TOP/FABM directory contains all the routines needed to run FABM and are all additions to the standard NEMO code. Whilst generally these scripts are transferable between different versions of NEMO, there are references to some general NEMO variables, parameters and routines that may change between different NEMO versions. Details on how these functions interact with the TOP code can be found [here](https://github.com/pmlmodelling/NEMO4.0-FABM/wiki/TOP). 
 
 To help understand the FABM code we will give a brief overview of each script.
 - [par_fabm.F90](#par_fabmf90)
